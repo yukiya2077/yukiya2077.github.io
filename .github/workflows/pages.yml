@@ -4,17 +4,6 @@ on:
   push:
     branches:
       - master
-    paths-ignore:
-      - 'LICENSE'
-      - '.gitignore'
-      - '**/*.md'
-      - '**/*.png'
-      - '**/*.jpg'
-      - '**/*.jpeg'
-      - '**/*.gif'
-      - '**/*.webp'
-      - '**/*.svg'
-
 permissions:
   contents: read
   pages: write

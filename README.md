@@ -1,11 +1,9 @@
-# Chiri 🌸
+# Chiri
 
 ![screenshot-light](public/screenshots/screenshot-light.png)
 ![screenshot-dark](public/screenshots/screenshot-dark.png)
 
 Chiri 是一个使用 [Astro](https://astro.build) 构建的极简博客主题，它在保持清爽风格的同时，提供了灵活的自定义选项。
-
-查看 [演示](https://chiri.the3ash.com/) 了解更多。
 
 ## 功能
 

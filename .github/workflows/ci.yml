@@ -2,21 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [main]
-    paths-ignore: &paths-ignore
-      - 'LICENSE'
-      - '.gitignore'
-      - '**/*.md'
-      - '**/*.png'
-      - '**/*.jpg'
-      - '**/*.jpeg'
-      - '**/*.gif'
-      - '**/*.webp'
-      - '**/*.svg'
+    branches: [master]
   pull_request:
-    branches: [main]
-    paths-ignore: *paths-ignore
-
+    branches: [master]
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true

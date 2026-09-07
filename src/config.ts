@@ -3,11 +3,11 @@ import type { ThemeConfig } from './types'
 export const themeConfig: ThemeConfig = {
   // SITE INFO ///////////////////////////////////////////////////////////////////////////////////////////
   site: {
-    website: 'https://chiri.the3ash.com/', // Site domain
+    website: 'https://yukiya2077.github.io/', // Site domain
     title: 'yukiya', // Site title
     author: 'yukiya', // Author name
-    description: 'Minimal blog built by Astro', // Site description
-    language: 'ch-CN' // Default language
+    description: 'yukiya 的个人博客，记录学习与生活', // Site description
+    language: 'zh-CN' // Default language
   },
 
   // GENERAL SETTINGS ////////////////////////////////////////////////////////////////////////////////////
