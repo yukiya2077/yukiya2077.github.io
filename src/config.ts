@@ -3,7 +3,7 @@ import type { ThemeConfig } from './types'
 export const themeConfig: ThemeConfig = {
   // SITE INFO ///////////////////////////////////////////////////////////////////////////////////////////
   site: {
-    website: 'https://yukiya.top/', // Site domain
+    website: 'https://yukiya2077.github.io/', // Site domain
     title: 'Yukiya', // Site title
     author: 'yukiya', // Author name
     description: 'Minimal blog built by Astro', // Site description

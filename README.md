@@ -40,6 +40,10 @@ Check the [demo](https://chiri.the3ash.com/) for more details.
 
 5. Build with `pnpm build` and deploy the generated `dist/` directory to any static hosting platform. Link Card metadata is fetched automatically during `pnpm dev` and `pnpm build` and stored in `src/data/link-card-metadata.json` so cards render as static HTML.
 
+### GitHub Pages
+
+This repository deploys to `https://yukiya2077.github.io/` when changes are pushed to `main`. In the repository settings, open **Pages** and set the build and deployment source to **GitHub Actions**. You can also start a deployment manually from the **Actions** tab.
+
 &emsp;[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start) [![Deploy to Vercel](https://vercel.com/button)](https://vercel.com/new)
 
 ## Commands
